@@ -87,7 +87,7 @@ Durante o desenvolvimento deste projeto, pude colocar em prática e consolidar c
 Você pode visualizar a página funcionando diretamente no navegador através dos links abaixo:
 
 - 🔗 **Deploy na Vercel:** https://a-era-artificial-rpgm.vercel.app/
-- 💻 **Repositório no GitHub:** 
+- 💻 **Repositório no GitHub:** https://github.com/glaudinilsonjunior-dev/A-Era-Artificial.git
 
 ---
 
