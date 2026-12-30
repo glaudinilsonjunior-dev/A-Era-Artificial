@@ -98,6 +98,3 @@ Este projeto está sob a licença **MIT**. Sinta-se à vontade para consultar e 
 
 ---
 
-
-[![GitHub](https://shields.io)](https://github.com/Junior766)
-[![LinkedIn](https://shields.io)](COLE_AQUI_O_LINK_DO_SEU_LINKEDIN)
