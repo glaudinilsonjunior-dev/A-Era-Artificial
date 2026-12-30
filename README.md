@@ -31,7 +31,8 @@ div align="center">
 
 <div align="center">
 
-![Preview do Projeto A Era Artificial](COLE_AQUI_O_LINK_DA_IMAGEM_DO_SEU_PRINT)
+<img width="1409" height="2298" alt="Captura de tela_30-12-2026_9331_127 0 0 1" src="https://github.com/user-attachments/assets/c5092685-1d7e-4bab-88b0-bcfb98e16b21" />
+
 
 </div>
 
@@ -85,8 +86,8 @@ Durante o desenvolvimento deste projeto, pude colocar em prática e consolidar c
 
 Você pode visualizar a página funcionando diretamente no navegador através dos links abaixo:
 
-- 🔗 **Deploy na Vercel:** [Acessar Projeto Online](COLE_AQUI_O_LINK_DA_VERCEL)
-- 💻 **Repositório no GitHub:** [Ver Código Fonte](COLE_AQUI_O_LINK_DO_REPOSITORIO)
+- 🔗 **Deploy na Vercel:** https://a-era-artificial-rpgm.vercel.app/
+- 💻 **Repositório no GitHub:** 
 
 ---
 
@@ -96,9 +97,6 @@ Este projeto está sob a licença **MIT**. Sinta-se à vontade para consultar e 
 
 ---
 
-## 👨‍💻 Autor
-
-Desenvolvido por **Junior** 👋
 
 [![GitHub](https://shields.io)](https://github.com/Junior766)
 [![LinkedIn](https://shields.io)](COLE_AQUI_O_LINK_DO_SEU_LINKEDIN)
