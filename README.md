@@ -4,11 +4,12 @@
 
 > Landing page desenvolvida para apresentar e divulgar o livro **"A Era Artificial"**, destacando sua sinopse, informações sobre o autor e chamada para ação.
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![Git](https://shields.io)
-![Vercel](https://shields.io)
-![Licença](https://shields.io)
+![HTML5](img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Licença](img.shields.io/badge/Licen%C3%A7a-MIT-green?style=for-the-badge)
+
 
 </div>
 
